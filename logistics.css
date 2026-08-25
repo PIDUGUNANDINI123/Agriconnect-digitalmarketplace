@@ -1,0 +1,20 @@
+/* Logistics and Sign-up Styles */
+.fpo-logistics-grid{display:grid;grid-template-columns:2fr 1fr;gap:16px;margin-top:16px}
+.fpo-route-map{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px;min-height:400px;display:flex;align-items:center;justify-content:center}
+.fpo-route-list{display:grid;gap:10px;max-height:600px;overflow-y:auto}
+.fpo-route-card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px;cursor:pointer;transition:.2s}
+.fpo-route-card:hover,.fpo-route-card.selected{border-color:#62ad78;background:#f5fbf5;box-shadow:0 0 0 1px #62ad7844}
+.fpo-route-card-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.fpo-route-card-header strong{font:700 12px Manrope;color:var(--ink)}
+.fpo-route-status{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:600;padding:3px 8px;border-radius:20px}
+.fpo-route-status.in-transit{background:#e8f5f3;color:#2b8f8e}
+.fpo-route-status.preparing{background:#fff3e8;color:#d98b5b}
+.fpo-route-status.delivered{background:#e8f3e9;color:#39855a}
+.fpo-route-details{display:grid;gap:6px;font-size:11px;color:#7e8d84;margin-top:8px}
+.fpo-route-details span{display:flex;align-items:center;gap:6px}
+.fpo-route-progress{margin-top:8px;height:6px;background:#e4ebe5;border-radius:3px;overflow:hidden}
+.fpo-route-progress-bar{height:100%;background:#62ad78;width:66.6%}
+.fpo-map-placeholder{font-size:14px;text-align:center;color:#7e8d84}
+.signup-link{display:flex;align-items:center;justify-content:center;gap:4px;color:#7e8d84;font-size:11px;margin-top:14px}
+.link-button{background:none;border:0;color:#62ad78;font-weight:600;text-decoration:underline;padding:0;cursor:pointer}
+.link-button:hover{color:#3d6549}
